@@ -1,1 +1,1 @@
-Welcome to the autoLOL wiki!
+请查看其他文档获取环境需求和代码运行方法。
