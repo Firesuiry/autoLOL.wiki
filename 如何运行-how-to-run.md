@@ -1,3 +1,6 @@
+# 一些变量的提前准备
+setting.py文件中
+需将PROJECT_ADDRESS变量设置为自己代码库所在路径
 
 # 运行操作
 1. 在VM虚拟机内安装系统及游戏，我这边使用的是WIN7的系统
@@ -9,3 +12,5 @@
 1. 将32位Python或者Anaconda的文件夹添加到环境变量的Path中
 1. 将32位Python或者Anaconda的文件夹中的“python.exe”文件重命名为“python32.exe”
 1. 此时可以运行run.bat直接开启脚本（需提前完成运行操作的1，2步操作）
+
+有运行问题可以邮件联系：4690734@qq.com或者提issue
